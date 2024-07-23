@@ -76,7 +76,7 @@ static uint32_t soc_ver_id_check(void)
 	}
 
 	chip_name = of_get_property(node, "efuse", NULL);
-	if (!strcmp(chip_name, "T618")) {
+	if (!strcmp(chip_name, "T618") || !strcmp(chip_name, "UMS512T")) {
 		chip_id = CHIP_T618;
 	} else {
 		chip_id = CHIP_T610;
